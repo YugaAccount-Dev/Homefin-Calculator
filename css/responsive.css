@@ -1,0 +1,69 @@
+@media (max-width: 980px) {
+  .nav-links { display:none; }
+  .hero { grid-template-columns:1fr 380px; }
+  .hero h1 { font-size:48px; }
+  .calculator-grid { grid-template-columns:1fr; }
+  .result-column { display:grid;grid-template-columns:1fr 1fr; }
+  .payment-card { grid-column:1/-1; }
+  .feature-grid { grid-template-columns:1fr; }
+  .scenario-cards { grid-template-columns:repeat(3,1fr); }
+}
+
+@media (max-width: 720px) {
+  .topbar { height:64px;padding:0 16px; }
+  main { padding:0 16px 40px; }
+  .brand { font-size:18px; }
+  .brand-mark { width:34px;height:34px; }
+  .hero { min-height:auto;grid-template-columns:1fr;padding:44px 0 28px; }
+  .hero h1 { font-size:42px; }
+  .hero-copy { font-size:14px; }
+  .hero-visual { min-height:260px;margin-top:20px;transform:scale(.85);transform-origin:center; }
+  .orbit-one { right:calc(50% - 150px); }
+  .orbit-two { right:calc(50% - 115px); }
+  .house-card { right:calc(50% - 100px); }
+  .mini-card-a { right:calc(50% - 174px); }
+  .mini-card-b { left:calc(50% - 174px); }
+  .calculator-section { padding-top:38px; }
+  .section-heading h2, .panel-heading h2 { font-size:20px; }
+  .calculator-grid { gap:16px; }
+  .input-panel, .payment-card, .annual-section, .schedule-section, .feature-panel { padding:16px; }
+  .dual-fields { grid-template-columns:1fr; }
+  .tenor-options { grid-template-columns:repeat(3,1fr); }
+  .result-column { display:flex; }
+  .payment-amount { font-size:32px; }
+  .payment-breakdown { grid-template-columns:1fr; }
+  .chart-grid { grid-template-columns:1fr; }
+  .chart-wrap { height:220px; }
+  .annual-chart-wrap { height:240px; }
+  .schedule-heading { align-items:flex-start;gap:12px; }
+  .schedule-filter { grid-template-columns:1fr auto; }
+  .schedule-filter label { grid-column:1/-1; }
+  .table-actions { flex-shrink:0; }
+  table { min-width:620px; }
+  .feature-grid { gap:16px; }
+  .scenario-cards { grid-template-columns:1fr; }
+  .cost-row { grid-template-columns:minmax(90px,1fr) 95px 90px 36px; }
+  .cost-summary { grid-template-columns:1fr; }
+  .affordability-result { grid-template-columns:1fr; }
+  .dti-bar, .affordability-result p { grid-column:1; }
+  .early-result { grid-template-columns:1fr 1fr; }
+  .period-row { grid-template-columns:1fr 10px 1fr 66px 36px; }
+}
+
+@media (max-width: 420px) {
+  .hero h1 { font-size:38px; }
+  .hero-visual { margin-left:-8px;margin-right:-8px; }
+  .action-row { grid-template-columns:1fr; }
+  .schedule-heading { flex-direction:column; }
+  .cost-row { grid-template-columns:1fr 1fr 36px; }
+  .cost-row .cost-name { grid-column:1/-1; }
+  .cost-summary { font-size:12px; }
+  .early-result { grid-template-columns:1fr; }
+  .period-row { grid-template-columns:1fr 10px 1fr 36px; }
+  .period-rate { grid-column:1/3; }
+  .remove-period { grid-column:4;grid-row:1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * { scroll-behavior:auto !important; transition:none !important; }
+}

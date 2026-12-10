@@ -1,0 +1,9 @@
+export const formatCurrency = (value) => new Intl.NumberFormat('id-ID', {
+  style: 'currency',
+  currency: 'IDR',
+  maximumFractionDigits: 0,
+}).format(Number.isFinite(value) ? value : 0);
+
+export const formatPercent = (value) => new Intl.NumberFormat('id-ID', {
+  maximumFractionDigits: 2,
+}).format(value);
